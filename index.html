@@ -3,16 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Desarrollo Web</title>
+  <title>Clan - Domótica y Automatización Inteligente</title>
   <style>
     body {
       background-color: #f4f7f6;
       color: #1f2933;
       font-family: Arial, sans-serif;
       padding: 40px;
+      line-height: 1.6;
     }
     h1 {
       color: #0f4c5c;
+      text-align: center;
     }
     h2 {
       color: #2b7a78;
@@ -20,11 +22,138 @@
     h3 {
       color: #4a5568;
     }
+    nav ul {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      gap: 20px;
+    }
+    nav a {
+      color: #0f4c5c;
+      font-weight: bold;
+      text-decoration: none;
+    }
+    section, aside {
+      margin-top: 25px;
+      padding: 20px;
+      background-color: #ffffff;
+      border-left: 4px solid #2b7a78;
+    }
+    footer {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #cbd5e0;
+      font-size: 0.9em;
+    }
   </style>
 </head>
 <body>
-  <h1>Clan - Domótica y Automatización Inteligente</h1>
-  <h2>Soluciones inteligentes para automatizar, proteger y optimizar espacios</h2>
-  <h3>Desarrollado por Ana Gissela Panchi Mallitasig</h3>
+
+  <header>
+    <h1>Clan - Domótica y Automatización Inteligente</h1>
+    <p>Soluciones inteligentes para automatizar, proteger y optimizar espacios</p>
+  </header>
+
+  <nav aria-label="Menú principal">
+    <ul>
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#quienes-somos">Quiénes Somos</a></li>
+      <li><a href="#servicios">Servicios o Productos</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section id="inicio">
+      <h2>Inicio</h2>
+      <article>
+        <h3>Bienvenidos a Clan</h3>
+        <p>
+          En <strong>Clan - Domótica y Automatización Inteligente</strong> diseñamos e implementamos
+          ecosistemas conectados para hogares, oficinas y comercios. Nuestro objetivo es brindar
+          control total sobre iluminación, climatización, seguridad y consumo energético desde
+          cualquier dispositivo móvil o asistente de voz.
+        </p>
+      </article>
+    </section>
+
+    <section id="quienes-somos">
+      <h2>Quiénes Somos</h2>
+      <article>
+        <h3>Nuestra Propuesta Tecnológica</h3>
+        <p>
+          Clan es un emprendimiento tecnológico especializado en el diseño, instalación e integración
+          de sistemas de domótica y automatización inteligente para espacios residenciales y comerciales.
+          Nacimos con la visión de transformar entornos tradicionales en espacios eficientes, seguros y
+          confortables mediante el uso estratégico del Internet de las Cosas (IoT) y sensores de última
+          generación. Nuestro equipo técnico desarrolla soluciones personalizadas que permiten gestionar
+          de forma remota e intuitiva la iluminación, los accesos, las cámaras de videovigilancia y la
+          climatización, reduciendo significativamente el consumo eléctrico diario. Nos caracterizamos
+          por ofrecer acompañamiento integral desde el diagnóstico inicial hasta el soporte postventa,
+          garantizando compatibilidad, estabilidad de red y facilidad de uso para cada cliente que
+          busca modernizar su hogar o negocio con tecnología confiable y escalable.
+        </p>
+        <figure>
+          <img src="domotica.jpg"alt="Sistema de domótica y control inteligente de Clan" width="300">
+          <figcaption>Control centralizado de iluminación, seguridad y climatización con Clan.</figcaption>
+        </figure>
+      </article>
+    </section>
+
+    <section id="servicios">
+      <h2>Servicios o Productos</h2>
+      <article>
+        <h3>Soluciones Disponibles</h3>
+        <ul>
+          <li><strong>Iluminación Inteligente:</strong> Automatización de escenas, regulación de intensidad y programación horaria mediante Wi-Fi o Zigbee.</li>
+          <li><strong>Seguridad y Control de Acceso:</strong> Cerraduras inteligentes, sensores de movimiento, alarmas conectadas y videovigilancia en tiempo real.</li>
+          <li><strong>Gestión Energética y Climatización:</strong> Termostatos inteligentes y medidores de consumo para optimizar el gasto eléctrico.</li>
+          <li><strong>Integración con Asistentes de Voz:</strong> Configuración centralizada compatible con Alexa, Google Home y aplicaciones móviles.</li>
+        </ul>
+      </article>
+      
+      <article>
+        <h3>Conoce cómo funciona la Domótica</h3>
+        <iframe
+          width="560"
+          height="315"
+          src="https://www.youtube.com/embed/Jl37xDMyvm8"
+          title="Introducción a la domótica y automatización inteligente"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+      </article>
+    </section>
+
+    <aside aria-label="Información adicional">
+      <h2>Información Relevante y Promociones</h2>
+      <article>
+        <h3>Horario y Beneficio del Mes</h3>
+        <p><strong>Horario de atención:</strong> Lunes a viernes de 08:30 a 18:00 | Sábados de 09:00 a 13:00.</p>
+        <p><strong>Promoción vigente:</strong> Diagnóstico técnico gratuito y 15% de descuento en el paquete inicial de iluminación inteligente.</p>
+      </article>
+    </aside>
+
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <article>
+        <h3>Comunícate con Nosotros</h3>
+        <p><strong>Correo electrónico:</strong> <a href="mailto:contacto@clandomotica.ec">contacto@clandomotica.ec</a></p>
+        <p><strong>Teléfono:</strong> <a href="tel:0984242774">0984242774</a></p>
+        <p><strong>Dirección:</strong> Av. Miguel Iturralde y San Ignacio, Latacunga, Ecuador</p>
+        <p>
+          <strong>Redes sociales:</strong>
+          <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer">Facebook</a> |
+          <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a> |
+          <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a>
+        </p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>Desarrollado por Ana Gissela Panchi Mallitasig | Asignatura: Desarrollo de Aplicaciones Web | Año: 2026-2027</p>
+  </footer>
+
 </body>
 </html>
