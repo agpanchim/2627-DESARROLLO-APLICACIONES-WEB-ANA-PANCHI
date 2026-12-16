@@ -4,156 +4,212 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Clan - Domótica y Automatización Inteligente</title>
-  <style>
-    body {
-      background-color: #f4f7f6;
-      color: #1f2933;
-      font-family: Arial, sans-serif;
-      padding: 40px;
-      line-height: 1.6;
-    }
-    h1 {
-      color: #0f4c5c;
-      text-align: center;
-    }
-    h2 {
-      color: #2b7a78;
-    }
-    h3 {
-      color: #4a5568;
-    }
-    nav ul {
-      list-style: none;
-      padding: 0;
-      display: flex;
-      gap: 20px;
-    }
-    nav a {
-      color: #0f4c5c;
-      font-weight: bold;
-      text-decoration: none;
-    }
-    section, aside {
-      margin-top: 25px;
-      padding: 20px;
-      background-color: #ffffff;
-      border-left: 4px solid #2b7a78;
-    }
-    footer {
-      margin-top: 30px;
-      padding-top: 15px;
-      border-top: 1px solid #cbd5e0;
-      font-size: 0.9em;
-    }
-  </style>
+  <!-- Bootstrap 5 CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <!-- Estilos CSS3 personalizados -->
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-  <header>
-    <h1>Clan - Domótica y Automatización Inteligente</h1>
-    <p>Soluciones inteligentes para automatizar, proteger y optimizar espacios</p>
+  <header class="text-center">
+    <div class="container">
+      <h1 class="fw-bold mb-2">Clan - Domótica y Automatización Inteligente</h1>
+      <p class="lead mb-4">Soluciones inteligentes para automatizar, proteger y optimizar espacios</p>
+      <a href="#servicios" class="btn btn-principal btn-lg me-2 mb-2">Ver Servicios</a>
+      <a href="#contacto" class="btn btn-outline-light btn-lg mb-2">Contáctanos</a>
+    </div>
   </header>
 
-  <nav aria-label="Menú principal">
-    <ul>
-      <li><a href="#inicio">Inicio</a></li>
-      <li><a href="#quienes-somos">Quiénes Somos</a></li>
-      <li><a href="#servicios">Servicios o Productos</a></li>
-      <li><a href="#contacto">Contacto</a></li>
-    </ul>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top" aria-label="Menú principal">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#inicio">Clan</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuClan" aria-controls="menuClan" aria-expanded="false" aria-label="Alternar navegación">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuClan">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#quienes-somos">Quiénes Somos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#servicios">Servicios o Productos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
   </nav>
 
-  <main>
-    <section id="inicio">
-      <h2>Inicio</h2>
+  <main class="container my-4">
+    <section id="inicio" class="bloque-seccion p-3 m-3">
+      <div class="row align-items-center g-3">
+        <div class="col-lg-8">
+          <article>
+            <h2 class="mb-2">Inicio</h2>
+            <h3 class="h5 mb-2">Bienvenidos a Clan</h3>
+            <p class="mb-0">
+              En <strong>Clan - Domótica y Automatización Inteligente</strong> diseñamos e implementamos
+              ecosistemas conectados para hogares, oficinas y comercios. Nuestro objetivo es brindar
+              control total sobre iluminación, climatización, seguridad y consumo energético desde
+              cualquier dispositivo móvil o asistente de voz.
+            </p>
+          </article>
+        </div>
+        <div class="col-lg-4 text-center">
+          <a href="#contacto" class="btn btn-principal w-100 py-2">Solicitar Diagnóstico</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="quienes-somos" class="bloque-seccion p-3 m-3">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-7">
+          <article>
+            <h2 class="mb-2">Quiénes Somos</h2>
+            <h3 class="h5 mb-2">Nuestra Propuesta Tecnológica</h3>
+            <p class="mb-0">
+              Clan es un emprendimiento tecnológico especializado en el diseño, instalación e integración
+              de sistemas de domótica y automatización inteligente para espacios residenciales y comerciales.
+              Nacimos con la visión de transformar entornos tradicionales en espacios eficientes, seguros y
+              confortables mediante el uso estratégico del Internet de las Cosas (IoT) y sensores de última
+              generación. Nuestro equipo técnico desarrolla soluciones personalizadas que permiten gestionar
+              de forma remota e intuitiva la iluminación, los accesos, las cámaras de videovigilancia y la
+              climatización, reduciendo significativamente el consumo eléctrico diario. Nos caracterizamos
+              por ofrecer acompañamiento integral desde el diagnóstico inicial hasta el soporte postventa,
+              garantizando compatibilidad, estabilidad de red y facilidad de uso para cada cliente que
+              busca modernizar su hogar o negocio con tecnología confiable y escalable.
+            </p>
+          </article>
+        </div>
+        <div class="col-lg-5 text-center">
+          <figure class="figure mb-0">
+            <img src="imagenes/domotica.jpg" alt="Sistema de domótica y control inteligente de Clan" class="img-fluid rounded imagen-domotica">
+            <figcaption class="figure-caption mt-2">Control centralizado de iluminación, seguridad y climatización con Clan.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicios" class="bloque-seccion p-3 m-3">
+      <h2 class="mb-2">Servicios o Productos</h2>
+      <h3 class="h5 mb-3">Soluciones Disponibles</h3>
+
+      <div class="row row-cols-1 row-cols-md-2 g-3 mb-4">
+        <div class="col">
+          <article class="card h-100 tarjeta-servicio">
+            <div class="card-body">
+              <h4 class="card-title h6 fw-bold">Iluminación Inteligente</h4>
+              <p class="card-text mb-0">Automatización de escenas, regulación de intensidad y programación horaria mediante Wi-Fi o Zigbee.</p>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100 tarjeta-servicio">
+            <div class="card-body">
+              <h4 class="card-title h6 fw-bold">Seguridad y Control de Acceso</h4>
+              <p class="card-text mb-0">Cerraduras inteligentes, sensores de movimiento, alarmas conectadas y videovigilancia en tiempo real.</p>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100 tarjeta-servicio">
+            <div class="card-body">
+              <h4 class="card-title h6 fw-bold">Gestión Energética y Climatización</h4>
+              <p class="card-text mb-0">Termostatos inteligentes y medidores de consumo para optimizar el gasto eléctrico.</p>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100 tarjeta-servicio">
+            <div class="card-body">
+              <h4 class="card-title h6 fw-bold">Integración con Asistentes de Voz</h4>
+              <p class="card-text mb-0">Configuración centralizada compatible con Alexa, Google Home y aplicaciones móviles.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+
       <article>
-        <h3>Bienvenidos a Clan</h3>
-        <p>
-          En <strong>Clan - Domótica y Automatización Inteligente</strong> diseñamos e implementamos
-          ecosistemas conectados para hogares, oficinas y comercios. Nuestro objetivo es brindar
-          control total sobre iluminación, climatización, seguridad y consumo energético desde
-          cualquier dispositivo móvil o asistente de voz.
-        </p>
+        <h3 class="h5 mb-3">Conoce cómo funciona la Domótica</h3>
+          <iframe
+            width="560"
+            height="315"
+            src="https://www.youtube.com/embed/Jl37xDMyvm8"
+            title="Introducción a la domótica y automatización inteligente"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+          </iframe>
+        </div>
       </article>
     </section>
 
-    <section id="quienes-somos">
-      <h2>Quiénes Somos</h2>
+    <aside class="bloque-seccion p-3 m-3" aria-label="Información adicional">
+      <h2 class="mb-2">Información Relevante y Promociones</h2>
       <article>
-        <h3>Nuestra Propuesta Tecnológica</h3>
-        <p>
-          Clan es un emprendimiento tecnológico especializado en el diseño, instalación e integración
-          de sistemas de domótica y automatización inteligente para espacios residenciales y comerciales.
-          Nacimos con la visión de transformar entornos tradicionales en espacios eficientes, seguros y
-          confortables mediante el uso estratégico del Internet de las Cosas (IoT) y sensores de última
-          generación. Nuestro equipo técnico desarrolla soluciones personalizadas que permiten gestionar
-          de forma remota e intuitiva la iluminación, los accesos, las cámaras de videovigilancia y la
-          climatización, reduciendo significativamente el consumo eléctrico diario. Nos caracterizamos
-          por ofrecer acompañamiento integral desde el diagnóstico inicial hasta el soporte postventa,
-          garantizando compatibilidad, estabilidad de red y facilidad de uso para cada cliente que
-          busca modernizar su hogar o negocio con tecnología confiable y escalable.
-        </p>
-        <figure>
-          <img src="domotica.jpg" alt="Sistema de domótica y control inteligente de Clan" width="300">
-          <figcaption>Control centralizado de iluminación, seguridad y climatización con Clan.</figcaption>
-        </figure>
-      </article>
-    </section>
-
-    <section id="servicios">
-      <h2>Servicios o Productos</h2>
-      <article>
-        <h3>Soluciones Disponibles</h3>
-        <ul>
-          <li><strong>Iluminación Inteligente:</strong> Automatización de escenas, regulación de intensidad y programación horaria mediante Wi-Fi o Zigbee.</li>
-          <li><strong>Seguridad y Control de Acceso:</strong> Cerraduras inteligentes, sensores de movimiento, alarmas conectadas y videovigilancia en tiempo real.</li>
-          <li><strong>Gestión Energética y Climatización:</strong> Termostatos inteligentes y medidores de consumo para optimizar el gasto eléctrico.</li>
-          <li><strong>Integración con Asistentes de Voz:</strong> Configuración centralizada compatible con Alexa, Google Home y aplicaciones móviles.</li>
-        </ul>
-      </article>
-      
-      <article>
-        <h3>Conoce cómo funciona la Domótica</h3>
-        <iframe
-          width="560"
-          height="315"
-          src="https://www.youtube.com/embed/Jl37xDMyvm8"
-          title="Introducción a la domótica y automatización inteligente"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-          allowfullscreen>
-        </iframe>
-      </article>
-    </section>
-
-    <aside aria-label="Información adicional">
-      <h2>Información Relevante y Promociones</h2>
-      <article>
-        <h3>Horario y Beneficio del Mes</h3>
-        <p><strong>Horario de atención:</strong> Lunes a viernes de 08:30 a 18:00 | Sábados de 09:00 a 13:00.</p>
-        <p><strong>Promoción vigente:</strong> Diagnóstico técnico gratuito y 15% de descuento en el paquete inicial de iluminación inteligente.</p>
+        <h3 class="h5 mb-2">Horario y Beneficio del Mes</h3>
+        <p class="mb-2"><strong>Horario de atención:</strong> Lunes a viernes de 08:30 a 18:00 | Sábados de 09:00 a 13:00.</p>
+        <p class="mb-0"><strong>Promoción vigente:</strong> Diagnóstico técnico gratuito y 15% de descuento en el paquete inicial de iluminación inteligente.</p>
       </article>
     </aside>
 
-    <section id="contacto">
-      <h2>Contacto</h2>
-      <article>
-        <h3>Comunícate con Nosotros</h3>
-        <p><strong>Correo electrónico:</strong> <a href="mailto:contacto@clandomotica.ec">contacto@clandomotica.ec</a></p>
-        <p><strong>Teléfono:</strong> <a href="tel:0984242774">0984242774</a></p>
-        <p><strong>Dirección:</strong> Av. Miguel Iturralde y San Ignacio, Latacunga, Ecuador</p>
-        <p>
-          <strong>Redes sociales:</strong>
-          <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer">Facebook</a> |
-          <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a> |
-          <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a>
-        </p>
-      </article>
+    <section id="contacto" class="bloque-seccion p-3 m-3">
+      <h2 class="mb-3">Contacto</h2>
+      <div class="row g-4">
+        <div class="col-lg-7">
+          <article>
+            <h3 class="h5 mb-3">Formulario de Contacto</h3>
+            <form action="#" method="post" class="row g-3">
+              <div class="col-md-6">
+                <label for="nombre" class="form-label">Nombre</label>
+                <input type="text" id="nombre" name="nombre" class="form-control" placeholder="Tu nombre" required>
+              </div>
+              <div class="col-md-6">
+                <label for="correo" class="form-label">Correo electrónico</label>
+                <input type="email" id="correo" name="correo" class="form-control" placeholder="correo@ejemplo.com" required>
+              </div>
+              <div class="col-12">
+                <label for="asunto" class="form-label">Asunto</label>
+                <input type="text" id="asunto" name="asunto" class="form-control" placeholder="Asunto de tu consulta" required>
+              </div>
+              <div class="col-12">
+                <label for="mensaje" class="form-label">Mensaje</label>
+                <textarea id="mensaje" name="mensaje" rows="4" class="form-control" placeholder="Escribe tu mensaje aquí..." required></textarea>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-principal">Enviar Mensaje</button>
+              </div>
+            </form>
+          </article>
+        </div>
+
+        <div class="col-lg-5">
+          <article>
+            <h3 class="h5 mb-3">Comunícate con Nosotros</h3>
+            <p class="mb-2"><strong>Correo electrónico:</strong> <a href="mailto:contacto@clandomotica.ec">contacto@clandomotica.ec</a></p>
+            <p class="mb-2"><strong>Teléfono:</strong> <a href="tel:0984242774">0984242774</a></p>
+            <p class="mb-3"><strong>Dirección:</strong> Av. Miguel Iturralde y San Ignacio, Latacunga, Ecuador</p>
+
+            <div class="d-flex flex-wrap gap-2 mb-3">
+              <a href="mailto:contacto@clandomotica.ec" class="btn btn-outline-secondary btn-sm">Correo</a>
+              <a href="https://maps.google.com/?q=Av.+Miguel+Iturralde+y+San+Ignacio,+Latacunga,+Ecuador" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary btn-sm">Ubicación</a>
+            </div>
+
+            <p class="mb-2"><strong>Redes sociales:</strong></p>
+            <div class="d-flex flex-wrap gap-2">
+              <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" class="btn btn-principal btn-sm">Facebook</a>
+              <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" class="btn btn-principal btn-sm">Instagram</a>
+              <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" class="btn btn-principal btn-sm">YouTube</a>
+            </div>
+          </article>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer>
-    <p>Desarrollado por Ana Gissela Panchi Mallitasig | Asignatura: Desarrollo de Aplicaciones Web | Año: 2026-2027</p>
+  <footer class="text-center">
+    <div class="container">
+      <p class="mb-0">Desarrollado por Ana Gissela Panchi Mallitasig | Asignatura: Desarrollo de Aplicaciones Web | Año: 2026-2027</p>
+    </div>
   </footer>
 
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
 </body>
 </html>

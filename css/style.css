@@ -1,0 +1,95 @@
+/* Estilos generales */
+body {
+  background-color: #f4f7f6;
+  color: #1f2933;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+/* Encabezado principal */
+header {
+  background-color: #0f4c5c;
+  color: #ffffff;
+  text-align: center;
+  padding: 32px 20px;
+}
+
+h1 {
+  color: #ffffff;
+  text-align: center;
+}
+
+h2 {
+  color: #2b7a78;
+}
+
+h3 {
+  color: #4a5568;
+}
+
+/* Menú de navegación */
+nav a {
+  text-decoration: none;
+}
+
+/* Bloques y tarjetas de contenido */
+.bloque-seccion {
+  background-color: #ffffff;
+  border-left: 4px solid #2b7a78;
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+}
+
+.tarjeta-servicio {
+  border: 1px solid #d9e2ec;
+  border-radius: 8px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tarjeta-servicio:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.1);
+}
+
+/* Botones personalizados */
+.btn-principal {
+  background-color: #2b7a78;
+  border-color: #2b7a78;
+  color: #ffffff;
+}
+
+.btn-principal:hover,
+.btn-principal:focus {
+  background-color: #0f4c5c;
+  border-color: #0f4c5c;
+  color: #ffffff;
+}
+
+/* Imagen adaptable */
+.imagen-domotica {
+  max-height: 280px;
+  object-fit: cover;
+}
+
+/* Pie de página */
+footer {
+  background-color: #1f2933;
+  color: #ffffff;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Adaptación para pantallas pequeñas (celulares) */
+@media (max-width: 576px) {
+  header {
+    padding: 22px 14px;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  .bloque-seccion {
+    border-left-width: 3px;
+  }
+}
